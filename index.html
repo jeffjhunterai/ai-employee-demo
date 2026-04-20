@@ -1,0 +1,1029 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hire an AI Employee — VA Staffer | $5,000 Setup · $500/mo</title>
+<meta name="description" content="Custom-built AI Employees, trained on your business, supervised by humans. Deploy in 30 days. Founded by VA Staffer.">
+<meta property="og:title" content="Hire an AI Employee — VA Staffer">
+<meta property="og:description" content="Custom-built, named, trained on your voice, supervised by a human. Deployed in 30 days.">
+<meta property="og:image" content="">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+    --navy: #0E1532;
+    --navy-mid: #141D3B;
+    --navy-light: #1E3A5F;
+    --purple: #4A2F6B;
+    --coral: #E77B61;
+    --coral-dark: #d86b51;
+    --green: #B7EC60;
+    --text: #F7F7F9;
+    --gray: #969FA6;
+    --gray-light: #E9EDF2;
+    --white: #FFFFFF;
+    --font-display: 'Fraunces', Georgia, serif;
+    --font-body: 'Inter', -apple-system, sans-serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: var(--font-body);
+    background: var(--navy);
+    color: var(--text);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* ─── NAV ─── */
+.top-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    padding: 0 40px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(14,21,50,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+.top-nav .brand {
+    font-family: var(--font-display);
+    font-weight: 900;
+    font-size: 1.1rem;
+    color: var(--green);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+.top-nav .brand span { color: var(--coral); }
+.top-nav .nav-cta {
+    background: var(--coral);
+    color: var(--navy);
+    font-weight: 700;
+    font-size: 0.85rem;
+    padding: 10px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    letter-spacing: 0.02em;
+    transition: background 0.2s;
+}
+.top-nav .nav-cta:hover { background: var(--coral-dark); }
+
+/* ─── LAYOUT ─── */
+.container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+.wide {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* ─── HERO ─── */
+.hero {
+    padding: 160px 0 100px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+.hero::before {
+    content: '';
+    position: absolute;
+    top: -200px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 800px;
+    height: 800px;
+    background: radial-gradient(circle, rgba(231,123,97,0.08) 0%, transparent 70%);
+    pointer-events: none;
+}
+.hero-headline {
+    font-family: var(--font-display);
+    font-size: clamp(2.2rem, 5vw, 3.6rem);
+    font-weight: 900;
+    line-height: 1.15;
+    margin-bottom: 24px;
+    letter-spacing: -0.02em;
+}
+.hero-headline em {
+    font-style: normal;
+    color: var(--coral);
+}
+.hero-sub {
+    font-size: 1.2rem;
+    color: var(--gray);
+    max-width: 600px;
+    margin: 0 auto 32px;
+    line-height: 1.6;
+}
+.hero-cta {
+    display: inline-block;
+    background: var(--coral);
+    color: var(--navy);
+    font-weight: 700;
+    font-size: 1.05rem;
+    padding: 18px 48px;
+    border-radius: 8px;
+    text-decoration: none;
+    letter-spacing: 0.01em;
+    transition: transform 0.15s, background 0.2s;
+    box-shadow: 0 4px 32px rgba(231,123,97,0.3);
+}
+.hero-cta:hover {
+    background: var(--coral-dark);
+    transform: translateY(-1px);
+}
+.hero-proof {
+    margin-top: 48px;
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    flex-wrap: wrap;
+    font-size: 0.95rem;
+    color: var(--gray);
+}
+.hero-proof strong { color: var(--green); font-weight: 700; }
+
+/* ─── SECTIONS ─── */
+.section {
+    padding: 100px 0;
+    border-top: 1px solid rgba(255,255,255,0.04);
+}
+.section-label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--green);
+    margin-bottom: 16px;
+    font-weight: 600;
+}
+.section-title {
+    font-family: var(--font-display);
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    font-weight: 900;
+    line-height: 1.15;
+    margin-bottom: 32px;
+    letter-spacing: -0.02em;
+}
+.section-title em { font-style: normal; color: var(--coral); }
+.section-body {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: var(--gray-light);
+    margin-bottom: 24px;
+}
+.section-body p { margin-bottom: 1.2em; }
+
+/* ─── PAIN SECTION ─── */
+.pain-card {
+    background: var(--navy-mid);
+    border-radius: 16px;
+    padding: 48px;
+    border: 1px solid rgba(255,255,255,0.06);
+    margin-bottom: 32px;
+}
+.pain-card .time {
+    font-family: var(--font-display);
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--coral);
+    margin-bottom: 24px;
+}
+
+/* ─── COMPARISON ─── */
+.compare-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.06);
+}
+.compare-col {
+    padding: 32px;
+}
+.compare-col.old {
+    background: rgba(255,255,255,0.02);
+    border-right: 1px solid rgba(255,255,255,0.06);
+}
+.compare-col.new {
+    background: rgba(183,236,96,0.04);
+}
+.compare-col h4 {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+.compare-col.old h4 { color: var(--gray); }
+.compare-col.new h4 { color: var(--green); }
+.compare-col ul { list-style: none; }
+.compare-col ul li {
+    padding: 8px 0;
+    font-size: 0.95rem;
+    color: var(--gray-light);
+    border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+.compare-col ul li:last-child { border: none; }
+.compare-col.old ul li::before { content: '✕ '; color: var(--coral); }
+.compare-col.new ul li::before { content: '✓ '; color: var(--green); }
+
+/* ─── METHOD CARDS ─── */
+.method-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin: 40px 0;
+}
+.method-card {
+    background: var(--navy-mid);
+    border: 1px solid rgba(255,255,255,0.06);
+    border-radius: 12px;
+    padding: 28px 24px;
+    text-align: center;
+}
+.method-card .icon {
+    font-size: 2.5rem;
+    margin-bottom: 16px;
+    display: block;
+}
+.method-card h4 {
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+.method-card p {
+    font-size: 0.9rem;
+    color: var(--gray);
+    line-height: 1.6;
+}
+
+/* ─── PRICING ─── */
+.price-table {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 40px 0;
+}
+.price-card {
+    background: var(--navy-mid);
+    border: 1px solid rgba(255,255,255,0.06);
+    border-radius: 16px;
+    padding: 36px 28px;
+    text-align: center;
+    position: relative;
+}
+.price-card.featured {
+    border-color: var(--coral);
+    box-shadow: 0 0 40px rgba(231,123,97,0.15);
+}
+.price-card.featured::before {
+    content: 'MOST POPULAR';
+    position: absolute;
+    top: -1px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--coral);
+    color: var(--navy);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    padding: 6px 16px;
+    border-radius: 0 0 8px 8px;
+}
+.price-card .role {
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+.price-card .role-name {
+    color: var(--green);
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+.price-card .price {
+    font-family: var(--font-display);
+    font-size: 2.8rem;
+    font-weight: 900;
+    margin-bottom: 4px;
+}
+.price-card .price-sub {
+    color: var(--gray);
+    font-size: 0.9rem;
+    margin-bottom: 24px;
+}
+.price-card ul {
+    list-style: none;
+    text-align: left;
+}
+.price-card ul li {
+    padding: 6px 0;
+    font-size: 0.9rem;
+    color: var(--gray-light);
+}
+.price-card ul li::before { content: '✓ '; color: var(--green); }
+.price-card .cta {
+    display: inline-block;
+    margin-top: 24px;
+    width: 100%;
+    text-align: center;
+}
+
+/* ─── AI EMPLOYEE ROSTER ─── */
+.roster-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+    margin: 40px 0;
+}
+.roster-card {
+    background: var(--navy-mid);
+    border: 1px solid rgba(255,255,255,0.06);
+    border-radius: 12px;
+    padding: 24px 18px;
+    text-align: center;
+    transition: border-color 0.2s;
+}
+.roster-card:hover { border-color: rgba(231,123,97,0.3); }
+.roster-card .avatar {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    margin: 0 auto 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+    font-weight: 700;
+    font-family: var(--font-display);
+    color: var(--coral);
+    border: 2px solid rgba(231,123,97,0.2);
+}
+.roster-card h4 {
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+.roster-card .role {
+    color: var(--green);
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+.roster-card .salary {
+    color: var(--gray);
+    font-size: 0.8rem;
+}
+
+/* ─── PROCESS STEPS ─── */
+.process-steps {
+    display: flex;
+    gap: 32px;
+    margin: 40px 0;
+}
+.process-step {
+    flex: 1;
+    text-align: center;
+}
+.process-step .num {
+    font-family: var(--font-display);
+    font-size: 3rem;
+    font-weight: 900;
+    color: var(--coral);
+    opacity: 0.3;
+    margin-bottom: 8px;
+}
+.process-step h4 {
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+.process-step p {
+    font-size: 0.9rem;
+    color: var(--gray);
+    line-height: 1.6;
+}
+
+/* ─── GUARANTEE ─── */
+.guarantee-card {
+    background: rgba(183,236,96,0.06);
+    border: 2px solid var(--green);
+    border-radius: 16px;
+    padding: 48px;
+    text-align: center;
+    margin: 40px 0;
+}
+.guarantee-card .badge {
+    font-size: 2rem;
+    margin-bottom: 16px;
+}
+.guarantee-card h3 {
+    font-family: var(--font-display);
+    font-size: 1.6rem;
+    font-weight: 900;
+    margin-bottom: 16px;
+}
+.guarantee-card p {
+    color: var(--gray-light);
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+/* ─── FAQ ─── */
+.faq-item {
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+.faq-q {
+    padding: 20px 0;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1.05rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    user-select: none;
+}
+.faq-q::after {
+    content: '+';
+    font-size: 1.5rem;
+    color: var(--green);
+    transition: transform 0.2s;
+}
+.faq-item.open .faq-q::after { content: '−'; }
+.faq-a {
+    display: none;
+    padding: 0 0 20px;
+    color: var(--gray);
+    line-height: 1.7;
+    font-size: 0.95rem;
+}
+.faq-item.open .faq-a { display: block; }
+
+/* ─── TESTIMONIALS ─── */
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin: 40px 0;
+}
+.testimonial {
+    background: var(--navy-mid);
+    border: 1px solid rgba(255,255,255,0.06);
+    border-radius: 12px;
+    padding: 28px;
+}
+.testimonial blockquote {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: var(--gray-light);
+    margin-bottom: 16px;
+    font-style: italic;
+}
+.testimonial .attribution {
+    font-size: 0.85rem;
+    color: var(--gray);
+}
+
+/* ─── FINAL CTA ─── */
+.final-cta {
+    text-align: center;
+    padding: 120px 0;
+    position: relative;
+}
+.final-cta::before {
+    content: '';
+    position: absolute;
+    top: -200px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(231,123,97,0.1) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+/* ─── MOBILE CTA ─── */
+.mobile-cta {
+    display: none;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 99;
+    padding: 12px 16px;
+    background: rgba(14,21,50,0.95);
+    backdrop-filter: blur(12px);
+    border-top: 1px solid rgba(255,255,255,0.06);
+}
+.mobile-cta a {
+    display: block;
+    background: var(--coral);
+    color: var(--navy);
+    text-align: center;
+    font-weight: 700;
+    font-size: 1rem;
+    padding: 14px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 768px) {
+    .hero { padding: 120px 0 60px; }
+    .section { padding: 60px 0; }
+    .compare-grid { grid-template-columns: 1fr; }
+    .compare-col.old { border-right: none; border-bottom: 1px solid rgba(255,255,255,0.06); }
+    .method-grid { grid-template-columns: repeat(2, 1fr); }
+    .price-table { grid-template-columns: 1fr; }
+    .roster-grid { grid-template-columns: repeat(2, 1fr); }
+    .process-steps { flex-direction: column; gap: 24px; }
+    .testimonial-grid { grid-template-columns: 1fr; }
+    .hero-proof { gap: 16px; font-size: 0.85rem; }
+    .pain-card { padding: 28px; }
+    .guarantee-card { padding: 28px; }
+    .mobile-cta { display: block; }
+    body { padding-bottom: 72px; }
+}
+
+/* ─── UTILITIES ─── */
+.text-center { text-align: center; }
+.mt-4 { margin-top: 40px; }
+.mb-4 { margin-bottom: 40px; }
+.divider {
+    width: 60px;
+    height: 3px;
+    background: var(--coral);
+    margin: 0 auto 40px;
+}
+.highlight-green { color: var(--green); }
+.highlight-coral { color: var(--coral); }
+.sm { font-size: 0.85rem; color: var(--gray); }
+</style>
+</head>
+<body>
+
+<!-- TOP NAV -->
+<nav class="top-nav">
+    <div class="brand">VA <span>Staffer</span></div>
+    <a href="#cta" class="nav-cta">Book Free Strategy Call →</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="top">
+    <div class="container">
+        <h1 class="hero-headline">
+            You didn't build a business.<br>
+            You built a job you can't quit.<br>
+            <em>Let's hire it some AI Employees.</em>
+        </h1>
+        <p class="hero-sub">
+            In 30 days, we build you an AI Employee — named, scoped, trained on your voice, integrated with your stack, and watched every single day by a real human on our team.
+        </p>
+        <a href="#cta" class="hero-cta">🟧 Book My Free Strategy Call →</a>
+        <div class="hero-proof">
+            <span><strong>11 years</strong> in business</span>
+            <span><strong>150+ VAs</strong> deployed</span>
+            <span><strong>250+ founders</strong> served</span>
+            <span><strong>$10M+</strong> in client revenue</span>
+        </div>
+    </div>
+</section>
+
+<!-- PAIN -->
+<section class="section">
+    <div class="container">
+        <div class="section-label">The Reality</div>
+        <h2 class="section-title">It's <em>11:47pm</em> on a Tuesday.</h2>
+        <div class="pain-card">
+            <div class="time">63 unread messages in Slack.</div>
+            <p class="section-body">
+                You closed the laptop once already. You're back in it. You know which ones are from clients. You know which ones are waiting on you. You can feel the exact shape of the regret you'll have tomorrow morning about every minute you're about to spend catching up tonight.
+            </p>
+            <p class="section-body">
+                The newsletter you were going to "knock out in 20 minutes" is still sitting in the Google Doc from last Wednesday. The podcast lead is cold now. You know it's cold.
+            </p>
+            <p class="section-body" style="font-family: var(--font-display); font-size: 1.3rem; color: var(--text); font-weight: 700;">
+                "I started this to have freedom. I built myself a prison with a salary."
+            </p>
+            <p class="section-body" style="color: var(--gray);">
+                You're not lazy. You're not disorganized. You're not bad at your job. You're excellent at it. You are, by most metrics, <em>excellent</em> at your job.
+            </p>
+            <p class="section-body" style="color: var(--coral); font-weight: 600;">
+                Now the business is bigger than one person — and there is nothing left for one person to cut.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- FAILED FIXES -->
+<section class="section" style="background: rgba(255,255,255,0.02);">
+    <div class="container">
+        <div class="section-label">Why Other Fixes Failed</div>
+        <h2 class="section-title">You already tried the <em>obvious fixes</em>.</h2>
+        <div class="compare-grid">
+            <div class="compare-col old">
+                <h4>The Old Way</h4>
+                <ul>
+                    <li>You open ChatGPT and start from scratch every time</li>
+                    <li><em>You</em> are the prompt engineer</li>
+                    <li>Outputs are generic and inconsistent</li>
+                    <li>No one's accountable when it goes sideways</li>
+                    <li>You pay for tools nobody logs into</li>
+                    <li>You learn AI by YouTube + trial and error</li>
+                    <li>Your team adds another tab to ignore</li>
+                    <li>Scaling = hiring more humans</li>
+                </ul>
+            </div>
+            <div class="compare-col new">
+                <h4>The New Way</h4>
+                <ul>
+                    <li>Your AI Employee already knows your voice, your offers, and your customers</li>
+                    <li>Your AI Employee has a <strong>named job description</strong></li>
+                    <li>Outputs are on-brand — trained on your brand</li>
+                    <li>A trained human supervises the work daily</li>
+                    <li>You pay for outcomes, not software seats</li>
+                    <li>We build it. You direct it.</li>
+                    <li>Your team gets a co-worker who actually shows up</li>
+                    <li>Scaling = expanding your AI Employee's scope</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- THE SHIFT -->
+<section class="section">
+    <div class="container">
+        <div class="section-label">The Insight</div>
+        <h2 class="section-title">You don't need more tools. You don't need more people.</h2>
+        <p class="section-body" style="font-size: 1.3rem; color: var(--text); font-weight: 500;">
+            You need a different <em>kind</em> of employee.
+        </p>
+        <p class="section-body">
+            The companies pulling away from their competitors right now aren't the ones with the biggest AI tool stacks. They're the ones who figured out that <span class="highlight-green">AI isn't software you use. It's a role you hire for.</span>
+        </p>
+        <p class="section-body" style="color: var(--gray); border-left: 3px solid var(--green); padding-left: 20px;">
+            "In 10 years, our 75,000 employees will be working alongside 7.5 million AI agents. That's 100 AI workers for every person." — Jensen Huang, CEO of Nvidia
+        </p>
+    </div>
+</section>
+
+<!-- JEFF'S STORY -->
+<section class="section" style="background: rgba(255,255,255,0.02);">
+    <div class="container">
+        <div class="section-label">The Founder</div>
+        <h2 class="section-title">A letter from <em>Jedff.</em></h2>
+        <div class="pain-card" style="border-left: 4px solid var(--coral);">
+            <p class="section-body">
+                <strong style="color: var(--text);">Hey — I'm Jeff.</strong> I'm the guy on the other end of this.
+            </p>
+            <p class="section-body">
+                I didn't set out to build an AI company. I set out to <em>escape documentation</em>.
+            </p>
+            <p class="section-body">
+                In 2013, I was a project manager at a Fortune 100 company. Good salary. Decent boss. And a secret I never told anyone: I hated almost every minute of it.
+            </p>
+            <p class="section-body">
+                So I did something crazy. I hired a virtual assistant <strong>out of my own pocket</strong> — paid her off the books, because I was too embarrassed to ask my company to approve it.
+            </p>
+            <p class="section-body">
+                Within a month, my output had doubled. My manager noticed. A few of my peers pulled me aside and asked what the hell I was doing.
+            </p>
+            <p class="section-body">
+                In 2014, I quit and started VA Staffer.
+            </p>
+            <p class="section-body">
+                On November 30, 2022, ChatGPT launched. And I'm going to tell you something I haven't said out loud very often: <strong style="color: var(--coral);">I felt sick.</strong>
+            </p>
+            <p class="section-body">
+                I had 150 virtual assistants on my team. Most of them had families. Several of them had kids they were putting through school with the money we paid them. And I could see — plain as day — that every single one of them was about to be in competition with a machine.
+            </p>
+            <p class="section-body" style="color: var(--green); font-weight: 600;">
+                Choice two: teach my entire team to run AI alongside their existing work. Bet the company that the future wasn't "AI replaces humans" — it was <strong>humans who run AI beat humans who don't, and beat AI that no one's watching.</strong>
+            </p>
+            <p class="section-body" style="font-family: var(--font-display); font-size: 1.2rem; color: var(--text);">
+                And somewhere in month two, the method clicked.<br>
+                Every AI needed a name. A job description. A voice. And a human who'd catch the edge cases before they reached the customer.<br>
+                <span class="highlight-coral" style="font-weight: 700;">I called it the AI Persona Method.</span>
+            </p>
+            <p class="section-body" style="color: var(--gray); font-style: italic;">
+                Every other AI agency started in 2023. We started in 2014.<br>
+                If you're going to hand a piece of your business to an AI Employee, you want the team that's been training humans to run AI since before AI was a LinkedIn buzzword.<br>
+                That's us.
+            </p>
+            <p class="section-body" style="color: var(--text); font-weight: 600;">
+                Come talk to us. Worst case, you leave with a plan.<br>
+                — <strong>Jedff J Hunter</strong><br>
+                <span style="color: var(--gray);">Founder &amp; CEO, VA Staffer</span>
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- AI PERSONA METHOD -->
+<section class="section">
+    <div class="container">
+        <div class="section-label">The Mechanism</div>
+        <h2 class="section-title">Why your AI Employee works when <em>"just using ChatGPT"</em> doesn't.</h2>
+        <div class="method-grid">
+            <div class="method-card">
+                <span class="icon">📛</span>
+                <h4>A Name</h4>
+                <p>Not "the AI." Not "the bot." A name — Beau, Harper, Max, Lucy. The second something has a name, your team treats it like a co-worker.</p>
+            </div>
+            <div class="method-card">
+                <span class="icon">📋</span>
+                <h4>A Job Description</h4>
+                <p>Specific. Scoped. Accountable. The same document a real hire would get on day one.</p>
+            </div>
+            <div class="method-card">
+                <span class="icon">🗣️</span>
+                <h4>A Voice</h4>
+                <p>We ingest your sales pages, emails, SOPs, and sales-call recordings. Your AI sounds like your business — because it was trained on your business.</p>
+            </div>
+            <div class="method-card">
+                <span class="icon">🧑‍💼</span>
+                <h4>A Human Operator</h4>
+                <p>Every AI Employee has a trained human on our payroll watching the work every single day. AI without a human operator is a liability. With one — it's an unfair advantage.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- OFFER STACK -->
+<section class="section" style="background: rgba(255,255,255,0.02);">
+    <div class="container">
+        <div class="section-label">The Offer</div>
+        <h2 class="section-title">Here's everything you get.</h2>
+        <div class="price-table">
+            <div class="price-card featured">
+                <div class="role">$5,000</div>
+                <div class="role-name">SETUP FEE</div>
+                <ul>
+                    <li>90-min Forging Session with Jeff</li>
+                    <li>Role Architecture Document</li>
+                    <li>Brand + Voice Training</li>
+                    <li>Knowledge Base Build</li>
+                    <li>Full Stack Integration</li>
+                    <li>Branded Identity (name, avatar, email)</li>
+                    <li>SOP Library (you own the IP)</li>
+                    <li>Team Onboarding Session</li>
+                    <li>30-Day Go-Live Support</li>
+                </ul>
+            </div>
+            <div class="price-card">
+                <div class="role">$500</div>
+                <div class="role-name">PER MONTH</div>
+                <ul>
+                    <li>Dedicated Human Operator (daily)</li>
+                    <li>Weekly optimization &amp; retraining</li>
+                    <li>New skill every 30 days</li>
+                    <li>Monthly Employee Review</li>
+                    <li>Priority Slack + email support</li>
+                    <li>Quarterly Strategy Call</li>
+                    <li>No hidden fees, ever</li>
+                </ul>
+            </div>
+            <div class="price-card">
+                <div class="role">🎁</div>
+                <div class="role-name">FOUNDING BONUSES</div>
+                <ul>
+                    <li>Jeff runs your Forging Session ($2,500 value)</li>
+                    <li>AI Persona Method course ($997)</li>
+                    <li>24 Ready-Made Personas ($497)</li>
+                    <li>Quarterly Biz Review ($1,200/yr)</li>
+                    <li>Featured Case Study slot</li>
+                </ul>
+            </div>
+        </div>
+        <p class="text-center" style="color: var(--gray); font-size: 0.95rem;">
+            <span style="text-decoration: line-through; color: var(--gray);">Total value: $68,000+</span><br>
+            <span style="color: var(--text); font-size: 1.3rem; font-weight: 700;">Your investment: $11,000 year one · About 1/6th the salary of the cheapest hire it replaces</span>
+        </p>
+    </div>
+</section>
+
+<!-- AI EMPLOYEE ROSTER -->
+<section class="section">
+    <div class="container">
+        <div class="section-label">Pick Your First Hire</div>
+        <h2 class="section-title">Which AI Employee do you hire first?</h2>
+        <p class="section-body text-center">Most founders start with one, fall in love, and add a second within 90 days.</p>
+        <div class="roster-grid">
+            <div class="roster-card">
+                <div class="avatar">H</div>
+                <h4>Harper</h4>
+                <div class="role">Marketing</div>
+                <div class="salary">Replaces: $62K–$95K</div>
+            </div>
+            <div class="roster-card">
+                <div class="avatar">M</div>
+                <h4>Max</h4>
+                <div class="role">Sales</div>
+                <div class="salary">Replaces: $55K–$85K + commission</div>
+            </div>
+            <div class="roster-card">
+                <div class="avatar">O</div>
+                <h4>Opal</h4>
+                <div class="role">Operations</div>
+                <div class="salary">Replaces: $65K–$110K</div>
+            </div>
+            <div class="roster-card">
+                <div class="avatar">R</div>
+                <h4>Remy</h4>
+                <div class="role">Customer Success</div>
+                <div class="salary">Replaces: $60K–$90K</div>
+            </div>
+            <div class="roster-card">
+                <div class="avatar">B</div>
+                <h4>Beau</h4>
+                <div class="role">Pages &amp; Assets</div>
+                <div class="salary">Replaces: $10K+/mo agency</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SOCIAL PROOF -->
+<section class="section" style="background: rgba(255,255,255,0.02);">
+    <div class="container">
+        <div class="section-label">Social Proof</div>
+        <h2 class="section-title">250+ businesses. 11 years. <em>$10M+</em> in client revenue.</h2>
+        <div class="testimonial-grid">
+            <div class="testimonial">
+                <blockquote>"Harper writes better LinkedIn posts than I do. She wrote 47 of them last month — while I was on vacation — and our inbound doubled."</blockquote>
+                <div class="attribution">— [Name, Title, $X Co., annual revenue]</div>
+            </div>
+            <div class="testimonial">
+                <blockquote>"I've hired 14 VAs in the last 4 years. None of them produced in six months what my AI Employee produced in the first 30 days."</blockquote>
+                <div class="attribution">— [Name, Title, $X Co.]</div>
+            </div>
+            <div class="testimonial">
+                <blockquote>"I was the skeptic. The difference isn't the AI. It's that VA Staffer built a job description for the AI and put a human on the payroll to supervise it."</blockquote>
+                <div class="attribution">— [Name, Title, $X Co.]</div>
+            </div>
+            <div class="testimonial">
+                <blockquote>"My margins stopped bleeding 60 days in. Same team, more volume, higher quality. I can't describe it except to say: it feels like cheating."</blockquote>
+                <div class="attribution">— [Name, Title, $X Co.]</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section">
+    <div class="container">
+        <div class="section-label">The Process</div>
+        <h2 class="section-title">Three steps. Thirty days. <em>Done.</em></h2>
+        <div class="process-steps">
+            <div class="process-step">
+                <div class="num">01</div>
+                <h4>Strategy Call</h4>
+                <p>30 minutes with our team. We diagnose which AI Employee would give you the most leverage first. If we're not the right fit, we'll tell you.</p>
+            </div>
+            <div class="process-step">
+                <div class="num">02</div>
+                <h4>We Build</h4>
+                <p>Days 1–30. Voice training, knowledge base, stack integration, QA, onboarding. You're looped in once a week. You are not project-managing us.</p>
+            </div>
+            <div class="process-step">
+                <div class="num">03</div>
+                <h4>They Go to Work</h4>
+                <p>Day 30+. Your AI Employee joins your team. We introduce them. We run the first week alongside you. From there: they work, a human watches the work daily.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- GUARANTEE -->
+<section class="section" style="background: rgba(255,255,255,0.02);">
+    <div class="container">
+        <div class="guarantee-card">
+            <div class="badge">🛡️</div>
+            <h3>The "Keep It All Anyway" Guarantee</h3>
+            <p>
+                30 days after your AI Employee goes live, if you don't look at it and think <em>"This is the highest-leverage $5,000 I've spent on this business in the last five years"</em> — we refund every dollar of the setup fee.
+            </p>
+            <p style="margin-top: 16px; color: var(--green); font-weight: 600;">
+                No forms. No "prove you used it." No clawback. You keep everything.
+            </p>
+            <p style="margin-top: 12px;">
+                The worst possible outcome: a month of work, a $5,000 refund, and a complete AI operating blueprint.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section class="section">
+    <div class="container">
+        <div class="section-label">FAQ</div>
+        <h2 class="section-title" style="text-align: center;">The questions we get on almost every call.</h2>
+        <div class="faq-item">
+            <div class="faq-q">What if my business is too weird for AI?</div>
+            <div class="faq-a">Some are. If we don't think we can deliver real leverage in 30 days, we'll say so on the call and refer you elsewhere.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q">What happens when the AI screws up?</div>
+            <div class="faq-a">Eventually, it will. That's why a trained human from our team watches the work every single day. They catch drift, flag edge cases, and escalate anything weird before it reaches your customers.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q">Why can't I just use ChatGPT myself?</div>
+            <div class="faq-a">You can. Most of our clients tried for 6–12 months. The problem isn't the AI. It's that ChatGPT is a tool, not an employee. No job description. No voice. No memory. No supervisor.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q">How is this different from hiring a VA?</div>
+            <div class="faq-a">A great VA does one thing at a time. An AI Employee does dozens in parallel, 24/7. But we don't think you should pick one. Our best clients have both.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q">When will I see results?</div>
+            <div class="faq-a">Meaningful output by week 2. Real leverage by day 30. "Real leverage" = you're not doing tasks you used to do, and you trust the output enough to ship it without reviewing every line.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q">Can I cancel?</div>
+            <div class="faq-a">Month-to-month. Cancel anytime. You keep the SOPs, the persona doc, the training data, the AI Employee setup.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q">Is my data safe?</div>
+            <div class="faq-a">Yes. Enterprise AI providers only. Your data never trains public models. NDAs and DPAs before any training starts. Full audit trail.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q">Will my team hate this?</div>
+            <div class="faq-a">They won't — because we onboard them too. AI is not replacing them. AI is removing the boring parts of their job so they can do the work they were actually hired for.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q">Why are you cheaper than Apex ($25K)?</div>
+            <div class="faq-a">Because we've been doing this for 11 years, and our cost of delivery is a lot lower than theirs. They're pure AI with no human layer. We include the human layer.</div>
+        </div>
+    </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="section final-cta" id="cta" style="border-top: 1px solid rgba(255,255,255,0.04);">
+    <div class="container">
+        <div class="section-label">Your Next Move</div>
+        <h2 class="section-title">You have two futures. You already know which one you want.</h2>
+        <p class="section-body" style="font-size: 1.1rem; max-width: 560px; margin: 0 auto 32px;">
+            <span class="highlight-coral" style="font-weight: 600;">Future A:</span> 12 months from now, it's 11:47pm on a Tuesday. You're still in the inbox. Still the bottleneck.
+        </p>
+        <p class="section-body" style="font-size: 1.1rem; max-width: 560px; margin: 0 auto 32px;">
+            <span class="highlight-green" style="font-weight: 600;">Future B:</span> 12 months from now, you have 2–3 AI Employees running the parts of your business you used to own. Your margins are up. You took a real weekend off — and nothing broke.
+        </p>
+        <p class="section-body" style="font-size: 1.1rem; max-width: 560px; margin: 0 auto 48px;">
+            The decision between A and B isn't about AI. <strong style="color: var(--text);">It's about whether you're willing to change your operating model.</strong>
+        </p>
+        <a href="#" class="hero-cta">🟧 Book My Free AI Employee Strategy Call →</a>
+        <p class="sm mt-4" style="margin-top: 16px;">
+            30 minutes. No slides. No pitch. A written plan either way — even if you don't hire us.
+        </p>
+        <p class="sm" style="margin-top: 8px;">
+            <strong style="color: var(--green);">10 founding-cohort spots per month. Price locks for life.</strong>
+        </p>
+    </div>
+</section>
+
+<!-- MOBILE CTA -->
+<div class="mobile-cta">
+    <a href="#cta">🟧 Book My Free Strategy Call →</a>
+</div>
+
+<script>
+// FAQ accordion
+document.querySelectorAll('.faq-q').forEach(q => {
+    q.addEventListener('click', () => {
+        const item = q.parentElement;
+        item.classList.toggle('open');
+    });
+});
+
+// Smooth scroll
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+        const id = a.getAttribute('href');
+        if (id === '#') return;
+        e.preventDefault();
+        document.querySelector(id)?.scrollIntoView({ behavior: 'smooth' });
+    });
+});
+</script>
+
+</body>
+</html>
